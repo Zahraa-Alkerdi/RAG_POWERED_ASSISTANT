@@ -1,0 +1,899 @@
+Category,Resume
+Data Science,"Skills * Programming Languages: Python (pandas, numpy, scipy, scikit-learn, matplotlib), Sql, Java, JavaScript/JQuery. * Machine learning: Regression, SVM, NaÃ¯ve Bayes, KNN, Random Forest, Decision Trees, Boosting techniques, Cluster Analysis, Word Embedding, Sentiment Analysis, Natural Language processing, Dimensionality reduction, Topic Modelling (LDA, NMF), PCA & Neural Nets. * Database Visualizations: Mysql, SqlServer, Cassandra, Hbase, ElasticSearch D3.js, DC.js, Plotly, kibana, matplotlib, ggplot, Tableau. * Others: Regular Expression, HTML, CSS, Angular 6, Logstash, Kafka, Python Flask, Git, Docker, computer vision - Open CV and understanding of Deep learning.Education Details 
+
+Data Science Assurance Associate 
+
+Data Science Assurance Associate - Ernst & Young LLP
+Skill Details 
+JAVASCRIPT- Exprience - 24 months
+jQuery- Exprience - 24 months
+Python- Exprience - 24 monthsCompany Details 
+company - Ernst & Young LLP
+description - Fraud Investigations and Dispute Services   Assurance
+TECHNOLOGY ASSISTED REVIEW
+TAR (Technology Assisted Review) assists in accelerating the review process and run analytics and generate reports.
+* Core member of a team helped in developing automated review platform tool from scratch for assisting E discovery domain, this tool implements predictive coding and topic modelling by automating reviews, resulting in reduced labor costs and time spent during the lawyers review.
+* Understand the end to end flow of the solution, doing research and development for classification models, predictive analysis and mining of the information present in text data. Worked on analyzing the outputs and precision monitoring for the entire tool.
+* TAR assists in predictive coding, topic modelling from the evidence by following EY standards. Developed the classifier models in order to identify ""red flags"" and fraud-related issues.
+
+Tools & Technologies: Python, scikit-learn, tfidf, word2vec, doc2vec, cosine similarity, NaÃ¯ve Bayes, LDA, NMF for topic modelling, Vader and text blob for sentiment analysis. Matplot lib, Tableau dashboard for reporting.
+
+MULTIPLE DATA SCIENCE AND ANALYTIC PROJECTS (USA CLIENTS)
+TEXT ANALYTICS - MOTOR VEHICLE CUSTOMER REVIEW DATA * Received customer feedback survey data for past one year. Performed sentiment (Positive, Negative & Neutral) and time series analysis on customer comments across all 4 categories.
+* Created heat map of terms by survey category based on frequency of words * Extracted Positive and Negative words across all the Survey categories and plotted Word cloud.
+* Created customized tableau dashboards for effective reporting and visualizations.
+CHATBOT * Developed a user friendly chatbot for one of our Products which handle simple questions about hours of operation, reservation options and so on.
+* This chat bot serves entire product related questions. Giving overview of tool via QA platform and also give recommendation responses so that user question to build chain of relevant answer.
+* This too has intelligence to build the pipeline of questions as per user requirement and asks the relevant /recommended questions.
+
+Tools & Technologies: Python, Natural language processing, NLTK, spacy, topic modelling, Sentiment analysis, Word Embedding, scikit-learn, JavaScript/JQuery, SqlServer
+
+INFORMATION GOVERNANCE
+Organizations to make informed decisions about all of the information they store. The integrated Information Governance portfolio synthesizes intelligence across unstructured data sources and facilitates action to ensure organizations are best positioned to counter information risk.
+* Scan data from multiple sources of formats and parse different file formats, extract Meta data information, push results for indexing elastic search and created customized, interactive dashboards using kibana.
+* Preforming ROT Analysis on the data which give information of data which helps identify content that is either Redundant, Outdated, or Trivial.
+* Preforming full-text search analysis on elastic search with predefined methods which can tag as (PII) personally identifiable information (social security numbers, addresses, names, etc.) which frequently targeted during cyber-attacks.
+Tools & Technologies: Python, Flask, Elastic Search, Kibana
+
+FRAUD ANALYTIC PLATFORM
+Fraud Analytics and investigative platform to review all red flag cases.
+â¢ FAP is a Fraud Analytics and investigative platform with inbuilt case manager and suite of Analytics for various ERP systems.
+* It can be used by clients to interrogate their Accounting systems for identifying the anomalies which can be indicators of fraud by running advanced analytics
+Tools & Technologies: HTML, JavaScript, SqlServer, JQuery, CSS, Bootstrap, Node.js, D3.js, DC.js"
+Data Science,"Education Details 
+May 2013 to May 2017 B.E   UIT-RGPV
+Data Scientist 
+
+Data Scientist - Matelabs
+Skill Details 
+Python- Exprience - Less than 1 year months
+Statsmodels- Exprience - 12 months
+AWS- Exprience - Less than 1 year months
+Machine learning- Exprience - Less than 1 year months
+Sklearn- Exprience - Less than 1 year months
+Scipy- Exprience - Less than 1 year months
+Keras- Exprience - Less than 1 year monthsCompany Details 
+company - Matelabs
+description - ML Platform for business professionals, dummies and enthusiasts.
+60/A Koramangala 5th block,
+Achievements/Tasks behind sukh sagar, Bengaluru,
+India                               Developed and deployed auto preprocessing steps of machine learning mainly missing value
+treatment, outlier detection, encoding, scaling, feature selection and dimensionality reduction.
+Deployed automated classification and regression model.
+linkedin.com/in/aditya-rathore-
+b4600b146                           Reasearch and deployed the time series forecasting model ARIMA, SARIMAX, Holt-winter and
+Prophet.
+Worked on meta-feature extracting problem.
+github.com/rathorology
+Implemented a state of the art research paper on outlier detection for mixed attributes.
+company - Matelabs
+description - "
+Data Science,"Areas of Interest Deep Learning, Control System Design, Programming in-Python, Electric Machinery, Web Development, Analytics Technical Activities q Hindustan Aeronautics Limited, Bangalore - For 4 weeks under the guidance of Mr. Satish, Senior Engineer in the hangar of Mirage 2000 fighter aircraft Technical Skills Programming Matlab, Python and Java, LabView, Python WebFrameWork-Django, Flask, LTSPICE-intermediate Languages and and MIPOWER-intermediate, Github (GitBash), Jupyter Notebook, Xampp, MySQL-Basics, Python Software Packages Interpreters-Anaconda, Python2, Python3, Pycharm, Java IDE-Eclipse Operating Systems Windows, Ubuntu, Debian-Kali Linux Education Details 
+January 2019 B.Tech. Electrical and Electronics Engineering  Manipal Institute of Technology
+January 2015    DEEKSHA CENTER
+January 2013    Little Flower Public School
+August 2000    Manipal Academy of Higher
+DATA SCIENCE 
+
+DATA SCIENCE AND ELECTRICAL ENTHUSIAST
+Skill Details 
+Data Analysis- Exprience - Less than 1 year months
+excel- Exprience - Less than 1 year months
+Machine Learning- Exprience - Less than 1 year months
+mathematics- Exprience - Less than 1 year months
+Python- Exprience - Less than 1 year months
+Matlab- Exprience - Less than 1 year months
+Electrical Engineering- Exprience - Less than 1 year months
+Sql- Exprience - Less than 1 year monthsCompany Details 
+company - THEMATHCOMPANY
+description - I am currently working with a Casino based operator(name not to be disclosed) in Macau.I need to segment the customers who visit their property based on the value the patrons bring into the company.Basically prove that the segmentation can be done in much better way than the current system which they have with proper numbers to back it up.Henceforth they can implement target marketing strategy to attract their customers who add value to the business."
+Advocate,"TECHNICAL QUALIFICATIONS: â¢ Windows, Ms. OfficeEducation Details 
+ LL.B  Guwahati, Assam University Law College, Guwahati University
+ B.Sc  Jagiroad, ASSAM, IN Jagiroad College
+    Morigaon College
+Advocate 
+
+Advocate - Gauhati High Court
+Skill Details 
+Company Details 
+company - Gauhati High Court
+description - of the Gauhati High Court and other subordinate Courts and Tribunals and Statutory Bodies in Guwahati from 2008. Numerous experiences of Civil, Criminal cases, cases under consumer forum.
+â¢ Handling a good number of Civil as well as Criminal Matters in District & Sessions Judge Court, Judge Court, C.J.M. Court, and Consumer Forum & also in the High Court.
+â¢ Working as Executive (Legal) at Hindustan Paper Corporation Limited (A Govt. of India Enterprise), Nagaon Paper Mill since Jan '2012.
+STRENGTH: 
+â¢ Adaptability: A penchant to adapt to the conditions & level of the environment accordance with the requirement of the given situation.
+â¢ Interpersonal: An extrovert to the core, prefer to interact with people of all walks of life and varying strata of society. Ability to quickly establish rapport with others.
+â¢ Team Work: Enjoy being a part of a group & achieve combined goals.
+ROLES AND RESPONSIBILITIES AT HPC LTD 
+â¢ Assisting in briefing counsels on matters relating to Nagaon Paper Mill, Cachar Paper Mill and also Nagaland Pulp and Paper Corporation Ltd.
+â¢ The task of legal vetting in all NIBs/NITs terms and conditions etc.
+â¢ Providing Legal views to protect the interest of the Corporation.
+â¢ Assisting in formulation and drafting of all Disciplinary matters.
+â¢ Liaisoning with all local bodies and also other forums."
+Advocate,"Education Details 
+ B.Com, LL.B.,   University of Clacutta, University of Burdwan
+ADVOCATE 
+
+
+Skill Details 
+Taxation matters Income Tax GST P Tax Accounts- Exprience - Less than 1 year months
+Filing of Income Tax Returns GST Returns e-TDS AIR and more- Exprience - Less than 1 year monthsCompany Details 
+company - own practice
+description - 1. Drafting and preparation of plaint, Accounts and move before relevant Authority to hear the cases"
+Advocate,"Education Details 
+ LLB.   Dibrugarh University
+Advocate 
+
+
+Skill Details 
+Legal.- Exprience - Less than 1 year monthsCompany Details 
+company - Legal.
+description - â¢ Advocate"
+Web Designing,"Education Details 
+January 2016 B.Sc. Information Technology Mumbai, Maharashtra University of Mumbai
+January 2012 HSC  Allahabad, Uttar Pradesh Allahabad university
+January 2010 SSC dot Net Allahabad, Uttar Pradesh Allahabad university
+Web designer and Developer Trainer 
+
+Web designer and Developer
+Skill Details 
+Web design- Exprience - 12 months
+Php- Exprience - 12 monthsCompany Details 
+company - NetTech India
+description - Working. ( salary - 12k)
+PERSONAL INTEREST
+
+Listening to Music, Surfing net, Watching Movie, Playing Cricket.
+company - EPI Center Academy
+description - Working.  ( Salary Contract based)
+company - Aptech Charni Road
+description - Salary Contract based)"
+Web Designing,"IT SKILLS Languages: C (Basic), JAVA (Basic) Web Technologies: HTML5, CSS3, Bootstrap, JavaScript, jQuery, Corel Draw, Photoshop, Illustrator Databases: MySQL5.0 IDE & Tools: Sublime Text, Notepad Operating Systems: Windows XP, Windows 7Education Details 
+September 2015 Bachelor of Engineer Information technology Nagpur, Maharashtra Nagpur University
+May 2011 HSC Secondary & Higher Secondary  State Board of Secondary
+June 2009 SSC Secondary & Higher Secondary  Maharashtra State Board of Secondary
+Web and Graphics Designer 
+
+Web and Graphics Designer - Virtuous Media Point, Pune
+Skill Details 
+BOOTSTRAP- Exprience - 24 months
+HTML5- Exprience - 24 months
+JAVASCRIPT- Exprience - 24 months
+jQuery- Exprience - 24 months
+COREL DRAW- Exprience - 24 months
+Adobe Photoshop- Exprience - 24 months
+Adobe Illustrator- Exprience - 12 months
+CSS3- Exprience - 24 monthsCompany Details 
+company - Virtuous Media Point
+description - 
+company - CNC Web World
+description - Internship Program: At e-sense IT Solution pvt.ltd. Nagpur as a Web Designing and Developement.
+* Presented in Project Competition in Innovesta 15 of Priyadarshini Indira Gandhi College of Engineering, Nagpur.
+* Presented in National Level Paper Presentation in TECH-WAVE 2015 of S.R.M.C.E., Nagpur.
+company - e-sense IT Solution pvt.ltd
+description - Key Result Areas:
+* Designed websites solutions by studying information needs, conferring with users, and studying systems flow, data usage, and work processes.
+* Understood process requirements and provided use cases for business, functional & technical requirements.
+* Interacted with users for requirement gathering, prepared functional specifications and low-level design documents.
+* Participated in the Software Development Life cycle (SDLC) and Agile methodology right from requirement analysis,
+* Performed detailed design of modules along with their implementation, and documentation integrated software modules
+Developed by other team members.
+
+Highlights:
+* Developed various modules as per customer requirement and identified and fixed number of bugs related to code, Database connectivity, UI Defects and so on.
+* Analyzed and modified existing codes to incorporate a number of changes in the application / user requirements, wrote new codes as required.
+* Coded, implemented and integrated complex programs using technologies such as HTML5, CSS3, JavaScript, jQuery, bootstrap.
+* Having good command on Graphics designing with effective ideas.
+
+PROJECTS
+
+* www.nitka.com, Nagpur united corporation (admin), Mintmetrix.com, Tagline videos (admin), Smartbadge (admin): -
+In all projects I have used technologies like HTML5, CSS3, Bootstrap, JavaScript, jQuery and text editor as sublime text.
+
+* www.shreekiaspack.co.in, www.3staragroproducts.com, www.luckystationery.co.in: - used technologies like HTML5, CSS3,
+Bootstrap, javascript and text editor as notepad++.
+
+* Design various Logos, Brochures, Advertising Banners, Visiting Cards, Pamphlet, Hoardings etc.
+
+B.E. FINAL YEAR PROJECT
+
+* Major Project: -
+
+Title: WEB BASED DISEASE DIAGNOSIS EXPERT SYSTEM.
+Duration: 1 Year
+
+Description: In this project we provide a website in which doctor gives online consultation for particular disease. System gives better suggestions for any health problems.
+
+* Mini Project Development-
+
+* SHOPPING MANAGEMENT SYSTEM Developed in C++.
+
+CURRICULUM & EXTRA CURRICULUM  ACTIVITIES
+company - FACE-IT
+description - Co-ordinator in project competition."
+Web Designing,"Technical Skills Web Technologies: Angular JS, HTML5, CSS3, SASS, Bootstrap, Jquery, Javascript. Software: Brackets, Visual Studio, Photoshop, Visual Studio Code Education Details 
+January 2015 B.E CSE Nagpur, Maharashtra G.H.Raisoni College of Engineering
+October 2009  Photography Competition Click Nagpur, Maharashtra Maharashtra State Board
+    College Magazine OCEAN
+Web Designer 
+
+Web Designer - Trust Systems and Software
+Skill Details 
+PHOTOSHOP- Exprience - 28 months
+BOOTSTRAP- Exprience - 6 months
+HTML5- Exprience - 6 months
+JAVASCRIPT- Exprience - 6 months
+CSS3- Exprience - Less than 1 year months
+Angular 4- Exprience - Less than 1 year monthsCompany Details 
+company - Trust Systems and Software
+description - Projects worked on:
+1. TrustBank-CBS
+Project Description: TrustBank-CBS is a core banking solution by Trust Systems.
+Roles and Responsibility:
+â Renovated complete UI to make it more modern, user-friendly, maintainable and optimised for bank use.
+â Shared the UI structure and guidelines to be incorporated, with development team of around 50
+members.
+â Achieved the target of project completion in given time frame.
+â Made required graphics for the project in photoshop
+
+2. Loan Bazar (Loan Appraisal)
+Project Description: Loan Bazar is a MVC-based application dedicated to creating and managing
+loan applications. The goal of this application is to streamline the process of loan application and integrate with existing CBS.
+Roles and Responsibility
+â Designed and developed modern and responsive UI of entire application and achieved the target in given time frame.
+â Made required graphics for the project in photoshop
+3. Capital Security Bond Application
+Project Description: Capital Security Bond Application is a MVC based application which provided an online platform to purchase gold bond
+Roles and Responsibility:
+â Designed and developed modern and responsive UI of entire application and achieved the target in given time frame.
+â Made required graphics for the project in photoshop
+
+4. SoftGST
+Project Description: SoftGST (Web Based Application) is an ASP application to every tax
+payers and its vendors for generating the GSTR returns on the basis of sales / purchase
+data, additionally the application can do the reconciliation of GSTR 2 A with purchase register.
+Roles and Responsibility:
+â Designed and developed the UI of Dashboard.
+
+5. Trust Analytica:
+Project Description: Trust Analytika is the mobile web app that shows bank asset, liability,
+income, expenses.
+Roles and Responsibility:
+â Designed and developed the landing page of the application.
+â Supported the developers in UI implementation
+
+6. Website's:
+Project Name:
+1. TSR Technology Services - http://tsrtechnologyservices.com
+2. Vidarbha Merchants Urban Co-Op Bank - http://vmcbank.com
+3. GISSS - http://gisss.co.in
+4. Softtrust USA - http://softtrustusa.com
+Roles and Responsibility
+â Communicated with clients to understand their requirement
+â Made mocks for the website
+â Designed and developed complete website and hosted them in stipulated time.
+company - www.jalloshband.com
+description - Project Name:
+1. Jallosh Band - www.jalloshband.com
+2. An Endeavor Foundation
+Roles and Responsibility:
+â Communicated with clients to understand their requirement
+â Made mocks for the website
+â Designed and developed complete website and hosted them in stipulated time.
+company - 10MagicalFingers
+description - National and international client interaction.
+â Management of digital data"
+Web Designing,"Education Details 
+ B.C.A Bachelor Computer Application Pune, Maharashtra Pune University
+ H.S.C.  Pune, Maharashtra Pune University
+ S.S.C.  Pune, Maharashtra Pune University
+Web Designing and Developer 
+
+php Developer - Exposys Pvt. Ltd
+Skill Details 
+Company Details 
+company - Exposys Pvt. Ltd
+description - Technical Skills
+Web Development: HTML5, CSS3, Bootstrap, PHP, Ajax, Jquery, JavaScript.
+Database: MySQL.
+Development Tools: Notepad++, Sublime Text2.
+Framework: Codeigniter.
+Server: Apache tomcat, Xampp Control Panel.
+Operating Systems: Windows.
+company - Exposys Pvt. Ltd
+description - Pune.	Augest 2017 to till date
+
+Project Details:
+Project-I: Pragat Bharat System
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX.
+Database Used: My SQL.
+Team size: 1
+Position: Software Developer
+Synopsis: This project aim is specially design for people. It is used to collect information to diifernt sector.
+
+Project-II: Go Ayur System
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX.
+Database Used: My SQL.
+Team size: 2
+Position: Software Developer
+Synopsis: Go Ayurveda Panchakarma center is one of most traditionally well established, professional and innovative providers of Classical
+Ayurvedic Health services and Kerala Panchakarma therapies.
+
+Project-III: Vitsanindia System
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX, JAVA SCRIPT.
+Database Used: My SQL.
+Team size: 2
+Position: Software Developer
+Synopsis: Online Shooping through app. This app is user friendly because there is a option for change language. User can to find different categories products as there choice.
+
+Project-IV: MahabaleshwarTours
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX, JAVA SCRIPT.
+Database Used: My SQL.
+Team size: 1
+Position: Software Developer
+Synopsis: In this system is to provide Online Registration, Tour Package Information, Ticket Booking, Online Payment and Searching Facility for Customer and also Generate Different types of Report.
+
+Project-V: Cityspaceindia
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX, JAVA SCRIPT.
+Database Used: My SQL.
+Team size: 1
+Position: Software Developer
+Synopsis: Service provider website we provide different categories.
+
+Project-VI: Fruitsbuddy
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX, JAVA SCRIPT.
+Database Used: My SQL.
+Team size: 1
+Position: Software Developer
+Synopsis: Fruitbuddy is to manage the details of fruits, Customer, Order, Transaction, Payment. It manages all the information about fruits, Stocks, Payment. The project is totally built at administrative end and thus only the administrator is guaranteed the access. The purpose of the project is to build an application program to reduce the manual work for managing the fruits, Customer, Stocks, Order.
+
+Project-VII: Totalcitee
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX, JAVA SCRIPT.
+Database Used: My SQL.
+Team size: 1
+Position: Software Developer
+Synopsis: Real Estate web application has been created for helping you to sell properties through web based user interface. Visitors on your website can view particular desired products using search engine facility.
+
+Project-VIII: Golchha
+Technologies Used: HTML, CSS, BOOTSTRAP, PHP, JQUERY, AJAX, JAVA SCRIPT.
+Database Used: My SQL.
+Team size: 1
+Position: Software Developer
+Synopsis: Service provider website we provide different categories."
+Web Designing,"Technical Skills Web Technologies: Angular JS, HTML5, CSS3, SASS, Bootstrap, Jquery, Javascript. Software: Brackets, Visual Studio, Photoshop, Visual Studio Code Education Details 
+January 2015 B.E CSE Nagpur, Maharashtra G.H.Raisoni College of Engineering
+October 2009  Photography Competition Click Nagpur, Maharashtra Maharashtra State Board
+    College Magazine OCEAN
+Web Designer 
+
+Web Designer - Trust Systems and Software
+Skill Details 
+PHOTOSHOP- Exprience - 28 months
+BOOTSTRAP- Exprience - 6 months
+HTML5- Exprience - 6 months
+JAVASCRIPT- Exprience - 6 months
+CSS3- Exprience - Less than 1 year months
+Angular 4- Exprience - Less than 1 year monthsCompany Details 
+company - Trust Systems and Software
+description - Projects worked on:
+1. TrustBank-CBS
+Project Description: TrustBank-CBS is a core banking solution by Trust Systems.
+Roles and Responsibility:
+â Renovated complete UI to make it more modern, user-friendly, maintainable and optimised for bank use.
+â Shared the UI structure and guidelines to be incorporated, with development team of around 50
+members.
+â Achieved the target of project completion in given time frame.
+â Made required graphics for the project in photoshop
+
+2. Loan Bazar (Loan Appraisal)
+Project Description: Loan Bazar is a MVC-based application dedicated to creating and managing
+loan applications. The goal of this application is to streamline the process of loan application and integrate with existing CBS.
+Roles and Responsibility
+â Designed and developed modern and responsive UI of entire application and achieved the target in given time frame.
+â Made required graphics for the project in photoshop
+3. Capital Security Bond Application
+Project Description: Capital Security Bond Application is a MVC based application which provided an online platform to purchase gold bond
+Roles and Responsibility:
+â Designed and developed modern and responsive UI of entire application and achieved the target in given time frame.
+â Made required graphics for the project in photoshop
+
+4. SoftGST
+Project Description: SoftGST (Web Based Application) is an ASP application to every tax
+payers and its vendors for generating the GSTR returns on the basis of sales / purchase
+data, additionally the application can do the reconciliation of GSTR 2 A with purchase register.
+Roles and Responsibility:
+â Designed and developed the UI of Dashboard.
+
+5. Trust Analytica:
+Project Description: Trust Analytika is the mobile web app that shows bank asset, liability,
+income, expenses.
+Roles and Responsibility:
+â Designed and developed the landing page of the application.
+â Supported the developers in UI implementation
+
+6. Website's:
+Project Name:
+1. TSR Technology Services - http://tsrtechnologyservices.com
+2. Vidarbha Merchants Urban Co-Op Bank - http://vmcbank.com
+3. GISSS - http://gisss.co.in
+4. Softtrust USA - http://softtrustusa.com
+Roles and Responsibility
+â Communicated with clients to understand their requirement
+â Made mocks for the website
+â Designed and developed complete website and hosted them in stipulated time.
+company - www.jalloshband.com
+description - Project Name:
+1. Jallosh Band - www.jalloshband.com
+2. An Endeavor Foundation
+Roles and Responsibility:
+â Communicated with clients to understand their requirement
+â Made mocks for the website
+â Designed and developed complete website and hosted them in stipulated time.
+company - 10MagicalFingers
+description - National and international client interaction.
+â Management of digital data"
+Mechanical Engineer,"Education Details 
+January 2018 Bachelor's of Engineering Engineering Mumbai, Maharashtra MGM College of Engineering
+ Diploma Mechanical Pune, Maharashtra MIT
+President of Mechanical Engineering Student's Association 
+
+President of Mechanical Engineering Student's Association
+Skill Details 
+Company Details 
+company - Full Throttle
+description - conducted by IIT
+Bombay.
+
+â¢   Worked as a President of Mechanical Engineering Student's Association [MESA] in
+MIT, Pune.
+company - R.C Car Race of STEPCONE
+description - paper & project contest and exhibition conducted by GMR Instiute of Technology."
+Mechanical Engineer,"Education Details 
+June 2014 to June 2018 BE Mechanical Engineering Pune, Maharashtra Savitribai Phule Pune University
+Mechanical Design Engineer 
+
+Mechanical design engineer
+Skill Details 
+Microsoft office, Autocad, Catia, Solidworks- Exprience - 6 monthsCompany Details 
+company - Push Engineering Pvt ltd
+description - Currently I am working as mechanical design engineer in Push engineering Pvt ltd. All types of ice making plant are designed and manufactured in our company. Design includes design of pressure vessel ,condenser, conveyor with the help of 3d modelling software. Also BOM Preparation of material.ERP System.
+company - Central Water and Power Research Station
+description - Pune)
+(Govt. of India)
+
+1 year experience as a Research assistant of R&D Department of mechanical workshop at
+Central Water and Power Research Station, Khadakwasla, Pune (Govt. of india)
+â¢ Experiences different project of generation of sea waves in laboratory useful for design of port and harbor structures of Mumbai, Chennai, Goa and foreign countries like Japan, Bangladesh etc.
+â¢ Wave generated by wave maker comes under mechanical workshop. Wave generated with the help of hydraulic as well as pneumatic system and also by regular wave generator.
+â¢ I experiences sea wave generation by hydraulic system. Experiences design of hydraulic system
+includes design of servo actuator, axial piston pump and electric motor under supervision and guidance by 'Scientist 'B' at CWPRS.
+
+â¢ SOFTWARES SKILLS
+â¢ Autocad
+â¢ Catia V5
+â¢ MS office
+â¢ ProE
+â¢ EXTRA CURRICULAR ACTIVITY
+â¢ Organize a National level Technical event in Mechanical Student Association (MESA)
+â¢ Coordinator of MESA as a treasurer.
+â¢ Attending 3d printing workshop in college.
+â¢ Work readiness training conducted by NASSCOM foundation and Global Talent Track in college.
+â¢ Life Skills training conducted by NASSCOM foundation and Global Talent Track in college.
+
+â¢ PERSONAL ATRIBUTES
+â¢ Positive Attitude
+â¢ Quick Learner
+â¢ Team Leader"
+Java Developer,"Education Details 
+January 2016 B.E Information Technology Pune, Maharashtra Sawitribai Phule Pune University
+Java Developer 
+
+Java Developer - Vertical Software
+Skill Details 
+Company Details 
+company - Vertical Software
+description - Expertise in design and development of web applications using J2EE, Servlets
+JSP, JavaScript, HTML, CSS, JQUERY, AJAX, JSON.
+
+Experienced in developing applications using MVC architecture.
+
+Good understanding of Software Development Life Cycle Phases such as Requirement
+gathering, analysis, design, development and unit testing.
+
+Languages & open Source Java, J2EE, Spring, Hibernate
+Frame Work
+
+Scripting Languages & Server Java JSP, Servlets, DB Connectivity's
+Side Program JDBC, JavaScript, jQuery, Ajax, JSON
+
+Application Server TomCat
+Database MongoDB, MySql
+IDEs Eclipse
+
+1. Project Title: Expense Ledger
+Role: Java Developer
+Tools and Technologies: Java, Jsp, Servlet, MySql, JavaScript, Json, Jquery, Ajax.
+
+2. Project Title: Trimurti Developer (Realestate)
+Role: Java Developer
+Tools and Technologies: Java, Jsp, Servlet, MySql, JavaScript, Json, Jquery, Ajax.
+
+3. Project Title: Vimay Enterprise
+Role: Java Developer
+Tools and Technologies: Java, Jsp, Spring, Hibernate, Maven, Jquery, Ajax.
+company - Higher Secondary School
+description - Pune, 58.8%"
+Java Developer,"TECHNICAL SKILLS Programming Languages: Java (Servlet, JSP, Spring Boot). Web Technology: HTML5, CSS3, Bootstrap, JavaScript, JQuery, Ajax, AngularJs. Database: MySQL. IDE and Tool: Eclipse, spring tool Suit, Net beans, Sublime Text, Atom. Operating System: Windows XP, 7, 8, 10. ACHIEVEMENT â¢ Java Developer Certificate from Unanth Technical Institute. â¢ Java Certificate from solo Learn. â¢ Command line crash Course certificate from Udemy. JOB DETAILS Education Details 
+January 2018 M.C.A  Pune, Maharashtra Pune University
+January 2015 B.C.A  Amravati, Maharashtra Amravati University
+January 2012 H.S.C  Amravati, Maharashtra Amravati University
+January 2010 S.S.C  Amravati, Maharashtra Amravati University
+Java developer 
+
+Full Stack Java Developer
+Skill Details 
+Css- Exprience - Less than 1 year months
+Ajax- Exprience - Less than 1 year months
+Servlet- Exprience - Less than 1 year months
+Html5- Exprience - Less than 1 year months
+Spring- Exprience - Less than 1 year months
+Java- Exprience - Less than 1 year months
+Jquery- Exprience - Less than 1 year months
+Jsp- Exprience - Less than 1 year months
+Javascript- Exprience - Less than 1 year months
+Bootstrap- Exprience - Less than 1 year months
+Spring Boot- Exprience - Less than 1 year monthsCompany Details 
+company - Salcluster technologies
+description - Worked as java developer. Developed 3 projects using java servlet jsp ajax and web technologies.
+company - Salcluster Technologies LLP.
+description - Technology: Core Java, Servlet and JSP, HTML5, CSS3, Bootstrap, Javascript, Jquery
+Ajax and Bootstrap.
+
+PROJECT DETAILS
+#1 Title: GST And Sales Billing Softwares
+â¢ Status: Completed
+â¢ Duration: 1.5 Months.
+â¢ Abstract: This is a Web application made by using Java (Servlet and JSP), JavaScript, Jquery, Ajax, and MySQL on back end. It is a client's website which is used for Billing. It includes GST Billing, Generate and print invoice. It has five master pages and four common pages. Masters include customer master, item master, uom master, setup master, reason master and common pages like sales order, payments, sales return and invoice.
+
+#2 Title: Dinman News website
+â¢ Status: Completed
+â¢ Duration: 1 Months.
+â¢ Abstract: This is a Website project by using Java (Servlet and JSP), JavaScript, Jquery, Ajax, and MySQL on back end. It is a clients website. It is used for displaying online video and text news.
+
+#2 Title: Agri Management Website
+â¢ Status: Completed
+â¢ Duration: 1.5 Months.
+â¢ Abstract: This is a Website project by using Java (Servlet and JSP), JavaScript, Jquery, Ajax, and MySQL on back end. It is used for purchasing and selling vegetables all over india.
+company - OmegaSoft Technologies pvt.ltd
+description - Company Name: OmegaSoft Technologies pvt.ltd. An  ISO certified Company.
+Duration: 5 months.
+Technology: Java Spring Hibernate, AngularJs, Ajax, KendoUI and BootStrap.
+Architecture: MVC Architecture and Service based Programming.
+Project Module: Login Registration and Role Assignment, Payments.
+
+INTERNSHIP PROJECT DETAILS
+#1 Title: Employment Times
+â¢ Status: Completed
+â¢ Duration: 4 Months.
+â¢ Abstract: This is a Website project using Java, Spring, Hibernate. Angular Js, Ajax and MySQL on back end. It is a client's website which is used for posting of newspapers all over India. It has 12 Modules. In which it has Admin Panel, E-paper Posting, Subscriptions, and many more. It is a very light weight website built by using MVC Architecture and Service based Architecture. We can also post advertisements on website and share the news on Facebook or any other social media directly. It has Payment module and users are able to make payments online through debit or credit card or E-Wallet."
+Java Developer,"SKILLS: - 1) Team leading 2) Self-motivated 3) Hard working â Strengths: Ready to learn new Programming Languages, Punctual, Discipline, Respectfulness. DECLARATION:- I hereby inform you that all the statement made above are true with the best of my knowledge and belief. Education Details 
+August 2014 to July 2017 MCA Computer Sciene Amravati, Maharashtra SGBAU, Amaravti
+Java Web Developer 
+
+
+Skill Details 
+Core Java,JSP,Servlet,Spring,Hibernate,Struts,Javascript- Exprience - 6 monthsCompany Details 
+company - Salcluster Technologies
+description - 1.  I am Java web developer
+2. Jsp , servlet, Sprinng MVC Technologies"
+Python Developer,"â¢ Operating Systems: Windows â¢ Others: MS Excel, MS Office, MS Power Point Key Projects Handled Project Title: fruit sorting and disease detection Client: Kranti Dynamics Team Size: 5 Education Details 
+January 2014 B.E. Electronics Mumbai, Maharashtra University of Mumbai
+Python Developer/analyst 
+
+python developer and data analyst
+Skill Details 
+python scripting,programming,developing- Exprience - 12 months
+frontend  ,html- Exprience - 12 months
+python liabrary, numpy,pandas,matplolib,requests,beautiful soap- Exprience - 12 months
+mysql- Exprience - 12 months
+django- Exprience - 12 months
+web scrapping- Exprience - Less than 1 year monthsCompany Details 
+company - Ace The Power of 5
+description - The Accountabilities:
+
+â Understanding the functional requirements of the application given by the client.
+
+â Participated in walkthroughs of business requirements, functional requirements and technical design to ensure their testability.
+
+â Responsible for Software Configuration Management of project deliverables.
+
+Technical skill set:
+
+â¢ Languages: C, C ++, Java, python,python liabray,mysql,django,html
+
+â¢ Scripting: Python,
+â¢ GUI development: Tk, Java
+company - kranti dyanamics
+description - programming,scripting,developer,web scrapping"
+Python Developer,"Technical Skills / Responsibilities: â¢ Hands on Experience with Production and Maintenance of Projects. â¢ Experience in handling projects in agile methodology. â¢ Experience in handling projects in SDLC, Involved in each stage of Software Development Life Cycle. â¢ Responsible to gather requirement (Customer Interaction) and providing Estimate & solution document then as per process FS, TS, Coding, UTP, UTR, PTF, SOW submission to customer. â¢ Having strong knowledge of Debugging and Testing based on Python and AS/400. â¢ Worked as Change Controller - Responsible for promoting changes in Development to UAT and LIVE environment through Pivotal Cloud Foundry. â¢ Have good communication skills, Inter personal skills, hardworking and result oriented as an Individual and in team. Certification and Trainings: â¢ Completed Internal Python training. â¢ Completed Internal Python Web Crawling training. â¢ Completed Internal Python Web Scraping training. â¢ Completed Internal Python for Data Science training. â¢ Completed Internal MongoDB training. â¢ Completed Internal MySQL training. â¢ Completed Internal PostgreSQL training. â¢ Completed Internal DJango training. â¢ Completed Internal Angular 6, HTML, CSS training. â¢ Completed German A1 level and preparing for A2 from Goethe-Institute. â¢ Completed Internal Core Java training. â¢ Completed IBM I series AS\400 Training course at Maples Institute, Pune. â¢ Complete Internal MOVEX ERP training (Techn: AS400/RPG/RPGLE) â¢ Completed Internal M3 ERP training (Techn: Java) â¢ Completed Internal Stream serve training. â¢ Completed M3 Enterprise Collaborator (MEC) training.Education Details 
+ M.Sc. Computer Science Pune, Maharashtra Pune University
+ B.Sc. Computer Science Pune, Maharashtra Pune University
+ H.S.C.  Pune, Maharashtra Pune University
+Python RESTful API developer 
+
+Python developer - KPIT Technologies
+Skill Details 
+Flask- Exprience - Less than 1 year months
+Python- Exprience - Less than 1 year months
+Restful- Exprience - Less than 1 year months
+Rest- Exprience - Less than 1 year months
+Numpy- Exprience - Less than 1 year months
+AS/400- Exprience - 90 monthsCompany Details 
+company - KPIT Technologies
+description - since 6th July 2011 to till date:
+
+â¢ Currently working as a Python API developer having 2 years of experience in Python- MongoDB/MySQL development/support project.
+â¢ Worked as a M3 Java developer and Stream serve developer of Movex/M3 ERP for 1
+year.
+â¢ Worked as a Senior AS400 and Stream serve developer of Movex/M3 ERP for 4 years.
+
+Technical Expertise:
+â¢ Python development:
+â¢ Python - MongoDB
+â¢ Python - MySql
+â¢ Python Cache & Memoization
+â¢ Python GIT
+â¢ Python PWS (Pivotal Web Service - Cloud Foundry)
+â¢ German A1 Level
+
+â¢ M3/Movex ERP development:
+â¢ M3 Java of Movex/M3 ERP
+â¢ AS400 development of Movex/M3 ERP
+â¢ Stream Server development of Movex/M3 ERP
+â¢ Movex/M3 Standards, RPG/400, CL/400, ILE RPG, ILE CL, DB2/400, QUERY400 and SQL/400, Subfiles, Printer Files, PF ,LF
+â¢ Movex/M3 Flows, Programs & database structure, MI Programs."
+DevOps Engineer,"Software Proficiency: â¢ Languages: Basics of C, SQL, PL/SQL,JAVA,JAVAEE,Javascript,HTML,CSS,jquery,mysql,Spring ,Hibernate. â¢ Software Tools: Xillinx, Modelsim, Matlab, Multisim. â¢ Operating Systems: Windows XP, Vista, 07, 08, Ubuntu. Project Profile: B.E. Project FPGA Implementation of Team Size: 4. Role: Programmer. AES Algorithm AES is Advanced Encryption Standard which is used in cryptography by which we can protect our data. It encrypted by a Secret Key. T.E. project Sorting Robot. Team Size: 3. Role: Mechanism designer. The TCS 230 sensor sorts the RGB color balls according to their color. Diploma Project RFID Based Student Team Size: 4. Role: Interface. Attendance System Using GSM. In this student show RFID card of his own and then message send via GSM to their parent that his ward is present.Education Details 
+May 2016 B.E. Savitribai Phule Pune, Maharashtra Pune University
+March 2010 S.S.C   Maharashtra Board
+DevOps Engineer 
+
+
+Skill Details 
+C- Exprience - 6 months
+C++- Exprience - 6 months
+Sql- Exprience - 6 months
+Pl/Sql- Exprience - 6 months
+Core Java- Exprience - 6 months
+Javascript- Exprience - Less than 1 year months
+HTML- Exprience - Less than 1 year months
+CSS- Exprience - Less than 1 year months
+Jquery- Exprience - Less than 1 year months
+JavaEE- Exprience - Less than 1 year months
+Mysql- Exprience - Less than 1 year months
+Python- Exprience - 6 monthsCompany Details 
+company - Parkar Consulting and Labs
+description - I'm working on the DevOps team in Parkar Consulting and Labs. I have hands on the AWS as well as Python"
+DevOps Engineer,"CORE COMPETENCIES ~ Ant ~ Maven ~ GIT ~ Bitbucket ~ Jenkins ~ Linux ~ Ansible ~ Shell Scripting ~Requirement Gathering ~Continuous Integration and Continuous Deployment ~ Software Development Life Cycle ~ Software Testing Life Cycle ~ Documentation & Reporting ~ Test Reports IT SKILLS â¢ Primary Skills: Dev-ops methodologies â¢ Programming Languages: C, Core Java â¢ Version Controls: GIT, Bitbucket â¢ Build Tools: ANT, Maven â¢ CI/CD Tools: Jenkins â¢ Configuration management: Ansible â¢ Scripting: Shell Script â¢ Application Servers: Apache Tomcat serverEducation Details 
+June 2015 to June 2017 Masters of science information technology Hyderabad, Telangana JNTU
+Devops Engineer 
+
+Devops Engineer - Nendrasys Technologies Pvt Ltd
+Skill Details 
+DEPLOYMENT- Exprience - 27 months
+Git- Exprience - 27 months
+DOCUMENTATION- Exprience - 26 months
+CHANGE MANAGEMENT- Exprience - 10 months
+CONFIGURATION MANAGEMENT- Exprience - 10 monthsCompany Details 
+company - Nendrasys Technologies Pvt Ltd
+description - Date
+
+Project Description:
+The Scope of the project is to design & develop e-commerce product features for sloan project. It's a basically B2B project where customer can buy all fixers, sinks related product. It focuses on the company, the stakeholders and applications, which allow for online sales, distribution and marketing of product.
+
+Responsibilities:
+o Detailed technical Knowledge and hands-on experience on DevOps, Automation, Build Engineering and Configura -
+tion Management.
+o Creating fully automated CI build and deployment infrastructure and processes for multiple projects.
+o Developing scripts for build, deployment, maintenance and related tasks using Jenkins.
+o Installing, configuring and maintaining Continuous Integration, Automation and Configuration Management tools.
+o Developing Ant, Maven and Shell scripts to automatically compile, package, deploy WAR, EAR and JAR files of mul- tiple applications to various platforms.
+o Creating Repositories, branches, managing the permissions of users and maintaining GIT, Bitbucket
+o Deploying and maintaining the code and application respectively and configuring the components which increase the re-usability.
+o Working closely with Architecture, Development, Test, Security and IT Services teams.
+o Supporting Business Analysts in getting used to the newly created jobs and Release activities.
+o Communicating daily with On-Site Team
+o Analyzing the requirements and identifying gaps & tracking logs, issues.
+
+PROJECT 2
+
+Nendrasys Technologies Pvt Ltd.,
+Project Name: Bangkok Bank Limited (BBL) Thaitrade (Commercial, E-commerce & Payment portal)
+company - Nendrasys Technologies Pvt Ltd
+description - Role: Devops Engineer
+â¢ Devops Engineer for a team that involved different development teams and multiple simultaneous software re- leases
+â¢ Participated in weekly release meetings with different teams to identify and mitigate potential risks associated with the releases.
+â¢ Responsible for Creating Repositories, branches, managing the permissions of users and maintaining GIT.
+â¢ Creating fully automated CI build and deployment infrastructure and processes for multiple projects.
+â¢ Analyze and resolve conflicts related to merging of source code for GIT
+â¢ Responsible for creating Ant and Maven scripts for build automation.
+â¢ Implemented the setup for Master slave architecture to improve the Performance of Jenkins.
+â¢ Handled end-to-end deployments and code propagation's across different environments, DEV to PROD.
+â¢ Handled the tasks of developing and maintaining the Change Tasks.
+â¢ Closely working with Developers, QA, Performance, UAT testers, IT Team.
+â¢ Created and maintained documentation of build and release processes and application configuration
+â¢ Coordinated with developers, Business Analyst and Mangers to make sure that code is deployed in the Production
+environment.
+
+PROJECT 1
+Nendrasys Technologies Pvt Ltd.,
+Project Name: Sloan Global Holdings (Sloan) (E-commerce)
+company - Nendrasys Technologies Pvt Ltd
+description - Project Description:
+BBL is development of an e-commerce payment portal System. As such BBL require a system which can support multiple
+merchants B2B/B2C e-commerce portal with various payment options via both online and offline. To achieve this BBL had
+made an agreement with Thai Trade, Thai Trade is one of the leading e-commerce website recognized by Thai
+government. In present Thai trade has a good base of users and sellers in several categories .The scope of the project is to design and develop e-commerce product features for BBLWTP project. It focuses on the company, the stakeholders and
+applications, which allow for online sales, distribution and marketing of electronics.
+
+Responsibilities:
+o Plan and track activities involved for build and deployment.
+o Resolving build issues
+o Developing scripts for build, deployment, maintenance and related tasks using Jenkins.
+o Collaboration with Development, QA, Product managements on build plans & schedules
+o Send daily and weekly reports to the team.
+o Involved in creating repositories, branches, merging activities, backup and restore activities in subversion
+servers.
+o Maintenance of Maven, shell scripts for safe builds and deploys."
+DevOps Engineer,"Skills VISA B1-VISA (USA) Onsite Visits to Sweden & US (Seattle) Education Details 
+January 2013 Post Graduate Diploma Information Technology Pune, Maharashtra Symbiosis Institute
+January 2007 Bachelor of Engineering Electronics and Telecommunications Pune, Maharashtra Pune University
+Cloud Operations Architect (DevOps) 
+
+Cloud Operations Architect (DevOps) - DevOps
+Skill Details 
+Cloud Computing- Exprience - 48 months
+Shell Scripting- Exprience - 96 months
+Python- Exprience - 6 months
+Automation- Exprience - 72 months
+Solution Architect- Exprience - Less than 1 year months
+Azure- Exprience - Less than 1 year months
+AWS- Exprience - Less than 1 year monthsCompany Details 
+company - DevOps
+description - Type: DevOps Engineer.
+Platform: AWS Cloud, Azure Cloud.
+Services: AWS EC2, RDS, CloudFormation Template, Lambda, Dynamo DB,		Cloud Watch, Auto-scaling, Elastic Bean stalk, Appdynamics.
+
+Here I manage Tibco Spotfire enterprise & Cloud Product support. Being the only Ops member in India I got a chance to recruit & build entire team of 15 members. I also worked on 4 different Projects / products simultaneously and added the hired members into these products.
+
+My responsibilities in this project include:
+1. Managing Tibco Spotfire Enterprise & Cloud environment.
+2. Helping India QA team with the pre-production environment for testing.
+3. Coordinating production deployment & hot-fixes.
+4. Leading the team and handling 4-projects.
+5. Arranging workshops over new AWS services for entire Team.
+
+Shell scripts for Automation:
+
+â¢ Wrote shell script to extract the AWS running instances and shut it down.
+â¢ Wrote shell script to extract free EIP and release those.
+â¢ Wrote Lambda function to trigger important scripts.
+company - Synechron Technologies Limited
+description - Type: Administration, automation & Monitoring.
+Platform: Linux/Unix, Linux-Xen Servers,
+Software: Puppet, Redhat Satellite server, my-sql database shell scripting.
+
+My responsibilities in this project included:
+1. Managing linux media servers farms and provide application support.
+2. Patching Linux physical and xen boxes.
+3. Creating Satellite channels on Satellite server.
+4. Automation via shell scripting and mysql DB support.
+5. Troubleshooting the customized applications.
+company - Tsys Limited
+description - Type: Development, automation & Monitoring.
+Platform: Linux/Unix, windows
+Software: mysql database, shell scripting.
+
+Here my responsibility was to provide access to the users on RHDS, Cvs and dot project servers.
+It also included providing access to users on dev/prod VDI servers. Handling mysql database and shell scripting to automate the tasks.
+
+My responsibilities in this project included:
+1. Requirements and Analysis: Understanding the requirements of the project and planning the environment and the access required.
+2. Implementing mysql replication over linux servers.
+3. Fine tuning the existing applications.
+4. Testing & debugging the scripts for any errors.
+company - Patni Computer Systems Limited
+description - Project: CPI
+Type: Development, automation & Monitoring.
+Platform: P8 Filenet, Linux/Unix, IBM AIX
+Software: Sound knowledge of HTML, shell scripting.
+Client: Genworth Financial
+Duration: 2 yrs 2 months.
+Role: Senior System Engineer
+
+CPI is a Maintenance Project that caters to maintenance/enhancements of different applications, which are a part of Genworth Imaging Solutions. It has different applications that process the scanned Insurance documents sent from different Providers and stores the information in Oracle Database and images in P8 Filenet. It has multiple applications to generate reports to be sent to providers.
+
+Administration Support:
+â¢ Providing support to the L1 engineers.
+â¢ Monitoring P8 Filenet application.
+â¢ Handling Tickets raised by the users.
+â¢ Administration of the 10 Linux Proxy servers and mysql servers.
+â¢ Implementing mysql replication.
+â¢ Checking the logs of the sites visited by the users and the data downloaded.
+
+Mysql / Oracle / SQL Support:
+â¢ Preparing SQL queries for the client users.
+â¢ Handling Oracle database.
+â¢ Testing insert, select, update queries over servers and deploying over production.
+â¢ Handling the bugs raised by the users.
+â¢ Implementing mysql replication over linux servers.
+â¢ Taking database backup through mysql dump.
+
+Application Support:
+â¢ To make sure that the customer applications like eProcess, Trexo are working fine.
+â¢ To make sure all the customized filenet instances are working fine.
+â¢ Writing scripts to automate few of the applications.
+
+Shell scripts for Automation:
+â¢ Wrote shell script to delete the logs older than five days which was successfully deployed over Production servers."
+Database,"SKILLS Bitcoin, Ethereum Solidity Hyperledger, Beginner Go, Beginner R3 Corda, Beginner Tendermint, Nodejs, C Programming, Java, Machine Learning specilaized in Brain Computer Interface, Computer Networking and Server Admin, Computer Vision, Data Analytics, Cloud Computing, Reactjs, angularEducation Details 
+January 2014 to January 2018 Bachelor of Engineering Computer Science & Engineering  Thakur College of Engineering and Technology
+September 2016 to March 2017  Dynamic Blood Bank System Mumbai, Maharashtra IIT
+January 2014 CBSE   Senior Secondary
+January 2011 CBSE Banking  VIDYASHRAM PUBLIC SCHOOL
+Blockchain Developer 
+
+Blockchain Developer - Zhypility Technologies
+Skill Details 
+NETWORKING- Exprience - 27 months
+DATA ANALYTICS- Exprience - 11 months
+COMPUTER VISION- Exprience - 6 months
+JAVA- Exprience - 6 months
+MACHINE LEARNING- Exprience - 6 monthsCompany Details 
+company - Zhypility Technologies
+description - une 2018
+company - Area Business Owner Amway Enterprise Limited
+description - Business Strategizing Promotion, Analytics and Networking Terms
+company - Virtual
+description - Developing Prototype of Smart India Hackthon to deployment level.
+3.Networking And Switch Intern Bharti Airtel Private Limited (Mumbai)
+company - 1.International Research Scholar- University Of Rome, Tor Vergata (Rome)
+description - Nov 2017 - Nov 2017
+Has done research on Reality Based Brain computer Interface and proposed paper in International Journal of Advanced Research (IJAR-20656) accepted paper by reviewer and Smart Kisan -Revolutionizing Country -IJSRD accepted for publication
+company - 
+description - under Reliance Jio (Mumbai) Dec 2017 - Jan 2017
+company - Maharastra State Government Hackthon
+description - 
+company - Virtual
+description - I was handling group of Interns in the marketing and sales team of nearby to promote on all social media platform the nearby products.
+company - Promotion And Stock Marketing Drums Foods International
+description - 
+company - 8.Data Science And Web Analytics POSITRON INTERNET (Virtual)
+description - 
+company - 
+description - I was making people aware about women equality rights and raise voice against violence through various modes of events and other sources of media to help the society.
+company - IIT Bombay And IIT KGP Startup
+description - 
+company - IIT Bombay And IIT KGP Startup
+description - "
+Database,"Hobbies â¢ Playing Chess â¢ Solving Rubik's Cube â¢ Watching Series Languages â¢ English â¢ Hindi â¢ Marathi Education Details 
+January 2014 to January 2017 Bachelorâs Degree Information Technology, First Class Pune, Maharashtra JSPMâs Jayawantrao Sawant College of Engineering
+January 2010 to January 2014 Diploma Information Technology, First Class Nashik, Maharashtra K. K. Wagh Polytechnic
+January 2010 SSC, First Class  Nashik, Maharashtra New Era English School
+Blockchain Developer 
+
+Blockchain Developer - Corpcloud Global Services Pvt. Ltd
+Skill Details 
+Blockchain- Exprience - 6 months
+Smart Contracts- Exprience - 6 months
+DApps- Exprience - 6 months
+MEAN Stack- Exprience - 12 monthsCompany Details 
+company - Corpcloud Global Services Pvt. Ltd.
+description - â¢ Worked productively with the Team to identify requirements and proposed ideas on enhancing the product.
+â¢ Developing and managing userâs Blockchain account wallets and transactions.
+â¢ Regularly monitoring smooth executions of Blockchain transactions and wallet functions along with identifying and correcting possible errors.
+â¢ Writing smart contracts, their APIâs and documenting them.
+company - Corpcloud Global Services Pvt. Ltd.
+description - â¢ Identifying complex bugs in the system and resolving them.
+â¢ Implemented and updated application modules under the direction of Seniors.
+â¢ Effectively coded required changes and alterations and checked in into repository using Bit Bucket.
+â¢ Performed code check-ins and check-outs regularly and worked with APIâs."
